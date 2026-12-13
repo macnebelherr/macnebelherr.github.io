@@ -1,8 +1,9 @@
 name: Deploy to Hostinger
 
+# Nur noch von Hand startbar (Actions -> Run workflow). Seit 13.12.2026 lässt
+# Hostinger GitHub nicht mehr an SSH ("Operation timed out"); hochgeladen wird
+# vom Mac mit ./deploy.sh. Bei jedem Push würde sonst eine Fehlermail kommen.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 jobs:
