@@ -1,61 +1,11 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import galerien from '../../data/galerien.json';
 
-const galleries = [
-  {
-    title: 'Feuerwerk der Turnkunst',
-    year: '2024',
-    category: 'Sport',
-    slug: 'feuerwerk-turnkunst-2024',
-    cover: 'https://images.unsplash.com/photo-1577416412292-747c6607f055?w=800&q=80',
-    description: 'Dynamische Sportfotografie beim Turnfest – Bewegung, Ausdruck und perfektes Timing.',
-  },
-  {
-    title: 'Wildpark Lüneburger Heide',
-    year: '2023',
-    category: 'Tierwelt',
-    slug: 'wildpark-lueneburger-heide-2023',
-    cover: 'https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=800&q=80',
-    description: 'Faszinierende Tierwelt in der Lüneburger Heide – nah und unverstellt.',
-  },
-  {
-    title: 'Natur',
-    year: '2022',
-    category: 'Natur',
-    slug: 'natur-2022',
-    cover: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&q=80',
-    description: 'Naturaufnahmen aus Wäldern, Feldern und stillen Landschaften.',
-  },
-  {
-    title: 'Sandkuhle',
-    year: '2019',
-    category: 'Landschaft',
-    slug: 'sandkuhle-2019',
-    cover: 'https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=800&q=80',
-    description: 'Strukturen, Licht und Schatten in einer ungewöhnlichen Landschaft.',
-  },
-  {
-    title: 'Eulenkasten',
-    year: '2019',
-    category: 'Tierwelt',
-    slug: 'eulenkasten-2019',
-    cover: 'https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=800&q=80',
-    description: 'Geduldige Nahaufnahmen von Eulen in ihrem natürlichen Umfeld.',
-  },
-  {
-    title: 'Vogelpark Walsrode',
-    year: '2017',
-    category: 'Tierwelt',
-    slug: 'vogelpark-walsrode-2017',
-    cover: 'https://images.unsplash.com/photo-1444464666168-49d633b86797?w=800&q=80',
-    description: 'Farbenfrohe und exotische Vögel aus dem Weltvogelpark Walsrode.',
-  },
-];
-
-const categories = ['Alle', ...new Set(galleries.map(g => g.category))];
+const categories = ['Alle', ...new Set(galerien.map(g => g.kategorie))];
 ---
 
-<BaseLayout title="Portfolio" description="Fotografie-Portfolio von Guido Walther – Tierwelt, Natur, Sport und Landschaft">
+<BaseLayout title="Portfolio" description="Fotografie-Portfolio von Guido Walther – Hunde, Porträts, Tierwelt, Natur und Landschaft">
 
   <!-- Page Header -->
   <div class="pt-32 pb-16 px-6 max-w-7xl mx-auto animate-fade-up opacity-0">
@@ -85,16 +35,16 @@ const categories = ['Alle', ...new Set(galleries.map(g => g.category))];
   <!-- Gallery Grid -->
   <div class="max-w-7xl mx-auto px-6 pb-20">
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="gallery-grid">
-      {galleries.map(gallery => (
+      {galerien.map(gallery => (
         <a
           href={`/portfolio/${gallery.slug}`}
           class="reveal gallery-item group block bg-zinc-900 rounded-xl overflow-hidden"
-          data-category={gallery.category}
+          data-category={gallery.kategorie}
         >
           <div class="aspect-[4/3] overflow-hidden">
             <img
-              src={gallery.cover}
-              alt={gallery.title}
+              src={gallery.titelbild}
+              alt={gallery.titel}
               class="w-full h-full object-cover"
               transition:name={`gallery-image-${gallery.slug}`}
               loading="lazy"
@@ -102,11 +52,11 @@ const categories = ['Alle', ...new Set(galleries.map(g => g.category))];
           </div>
           <div class="p-5">
             <div class="flex items-center justify-between mb-2">
-              <span class="text-orange-400 text-xs tracking-widest uppercase">{gallery.category}</span>
-              <span class="text-zinc-600 text-xs">{gallery.year}</span>
+              <span class="text-orange-400 text-xs tracking-widest uppercase">{gallery.kategorie}</span>
+              <span class="text-zinc-600 text-xs">{gallery.bilder.length} Fotos</span>
             </div>
-            <h2 class="text-white font-light text-lg group-hover:text-orange-400 transition-colors">{gallery.title}</h2>
-            <p class="text-zinc-500 text-sm mt-2 leading-relaxed">{gallery.description}</p>
+            <h2 class="text-white font-light text-lg group-hover:text-orange-400 transition-colors">{gallery.titel}</h2>
+            <p class="text-zinc-500 text-sm mt-2 leading-relaxed">{gallery.beschreibung}</p>
           </div>
         </a>
       ))}

@@ -1,56 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import galerien from '../data/galerien.json';
 
-const galleries = [
-  {
-    title: 'Feuerwerk der Turnkunst',
-    year: '2024',
-    category: 'Sport',
-    slug: 'feuerwerk-turnkunst-2024',
-    cover: 'https://images.unsplash.com/photo-1577416412292-747c6607f055?w=800&q=80',
-    description: 'Dynamische Sportfotografie beim Turnfest',
-  },
-  {
-    title: 'Wildpark Lüneburger Heide',
-    year: '2023',
-    category: 'Tierwelt',
-    slug: 'wildpark-lueneburger-heide-2023',
-    cover: 'https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=800&q=80',
-    description: 'Tierfotografie in der Lüneburger Heide',
-  },
-  {
-    title: 'Natur',
-    year: '2022',
-    category: 'Natur',
-    slug: 'natur-2022',
-    cover: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&q=80',
-    description: 'Naturaufnahmen aus verschiedenen Regionen',
-  },
-  {
-    title: 'Sandkuhle',
-    year: '2019',
-    category: 'Landschaft',
-    slug: 'sandkuhle-2019',
-    cover: 'https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=800&q=80',
-    description: 'Landschaftsfotografie an der Sandkuhle',
-  },
-  {
-    title: 'Eulenkasten',
-    year: '2019',
-    category: 'Tierwelt',
-    slug: 'eulenkasten-2019',
-    cover: 'https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=800&q=80',
-    description: 'Eulenfotografie mit besonderem Licht',
-  },
-  {
-    title: 'Vogelpark Walsrode',
-    year: '2017',
-    category: 'Tierwelt',
-    slug: 'vogelpark-walsrode-2017',
-    cover: 'https://images.unsplash.com/photo-1444464666168-49d633b86797?w=800&q=80',
-    description: 'Exotische Vögel aus dem Weltvogelpark',
-  },
-];
 ---
 
 <BaseLayout title="Startseite">
@@ -122,22 +73,22 @@ const galleries = [
 
       <div id="filmstrip-viewport" class="filmstrip-viewport overflow-x-auto md:overflow-x-hidden snap-x snap-mandatory md:snap-none">
         <div id="filmstrip-track" class="flex gap-5 px-6 w-max md:will-change-transform">
-          {galleries.map((gallery, i) => (
+          {galerien.map((gallery, i) => (
             <a
               href={`/portfolio/${gallery.slug}`}
               class="gallery-item group block relative bg-zinc-900 rounded-xl overflow-hidden shrink-0 snap-start w-[78vw] sm:w-[55vw] md:w-[38vw] lg:w-[32vw] h-[55vh] md:h-[62vh]"
             >
               <img
-                src={gallery.cover}
-                alt={gallery.title}
+                src={gallery.titelbild}
+                alt={gallery.titel}
                 class="w-full h-full object-cover"
                 transition:name={`gallery-image-${gallery.slug}`}
                 loading={i > 2 ? 'lazy' : 'eager'}
               />
               <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-transparent opacity-70 group-hover:opacity-90 transition-opacity duration-300"></div>
               <div class="absolute bottom-0 left-0 right-0 p-6">
-                <span class="text-orange-400 text-xs tracking-widest uppercase">{gallery.category} · {gallery.year}</span>
-                <h3 class="text-white text-xl font-light mt-1">{gallery.title}</h3>
+                <span class="text-orange-400 text-xs tracking-widest uppercase">{gallery.kategorie} · {gallery.bilder.length} Fotos</span>
+                <h3 class="text-white text-xl font-light mt-1">{gallery.titel}</h3>
               </div>
             </a>
           ))}
