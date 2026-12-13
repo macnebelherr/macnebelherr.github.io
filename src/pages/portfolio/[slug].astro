@@ -27,7 +27,8 @@ const gallery = galerien.find(g => g.slug === Astro.params.slug)!;
 
   <!-- Image Grid -->
   <div class="max-w-7xl mx-auto px-6 pb-20">
-    <div class="columns-1 md:columns-2 gap-4 space-y-4">
+    <!-- Guido 13.12.2026: Bilder etwas kleiner -> am Computer 3 Spalten statt 2 -->
+    <div class="columns-1 md:columns-2 lg:columns-3 gap-4 space-y-4">
       {/* Erstes Bild = Morph-Ziel: eigener Zweig, damit transition:name nur hier
           gesetzt wird und kein .reveal das Ziel unsichtbar macht */}
       {gallery.bilder.map((bild, i) => i === 0 ? (
