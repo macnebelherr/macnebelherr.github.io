@@ -1,5 +1,11 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import galerien from '../data/galerien.json';
+
+// Zahlen für die Kennzahlen unten – aus den Galeriedaten, damit sie nie veralten
+const anzahlGalerien = galerien.length;
+const fotosGesamt = galerien.reduce((summe, g) => summe + g.bilder.length, 0);
+const fotosGerundet = `${Math.floor(fotosGesamt / 50) * 50}+`;   // z. B. 765 -> "750+"
 
 const cameras = [
   {
@@ -130,11 +136,11 @@ const lenses = [
         <!-- Stats -->
         <div class="grid grid-cols-3 gap-6 pt-6 border-t border-zinc-800">
           <div>
-            <div class="text-3xl font-thin text-orange-400">7</div>
+            <div class="text-3xl font-thin text-orange-400">{anzahlGalerien}</div>
             <div class="text-zinc-500 text-sm mt-1">Galerien</div>
           </div>
           <div>
-            <div class="text-3xl font-thin text-orange-400">500+</div>
+            <div class="text-3xl font-thin text-orange-400">{fotosGerundet}</div>
             <div class="text-zinc-500 text-sm mt-1">Fotos</div>
           </div>
           <div>
@@ -145,14 +151,6 @@ const lenses = [
 
         <!-- Links -->
         <div class="pt-4 flex gap-4 flex-wrap">
-          <a
-            href="https://guidowalther.myportfolio.com"
-            target="_blank"
-            rel="noopener"
-            class="px-6 py-2.5 rounded-full border border-zinc-700 text-sm tracking-wider uppercase hover:border-orange-400 hover:text-orange-400 transition-colors"
-          >
-            Adobe Portfolio
-          </a>
           <a
             href="/contact"
             class="px-6 py-2.5 rounded-full bg-orange-400 text-zinc-950 text-sm tracking-wider uppercase font-medium hover:bg-orange-300 transition-colors"

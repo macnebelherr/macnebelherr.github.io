@@ -2087,26 +2087,26 @@
    },
    {
     "src": "/fotos/tiere-und-voegel/tiere-und-voegel-026.jpg",
-    "breite": 1024,
-    "hoehe": 546,
-    "quelle": "flickr"
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
    },
    {
     "src": "/fotos/tiere-und-voegel/tiere-und-voegel-027.jpg",
-    "breite": 1024,
-    "hoehe": 683,
-    "quelle": "flickr"
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
    },
    {
     "src": "/fotos/tiere-und-voegel/tiere-und-voegel-028.jpg",
-    "breite": 1024,
-    "hoehe": 683,
-    "quelle": "flickr"
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
    },
    {
     "src": "/fotos/tiere-und-voegel/tiere-und-voegel-029.jpg",
     "breite": 1024,
-    "hoehe": 683,
+    "hoehe": 546,
     "quelle": "flickr"
    },
    {
@@ -3083,6 +3083,1626 @@
     "breite": 1024,
     "hoehe": 576,
     "quelle": "flickr"
+   }
+  ]
+ },
+ {
+  "slug": "wildpark-lueneburger-heide",
+  "titel": "Wildpark Lüneburger Heide",
+  "kategorie": "Tierwelt",
+  "beschreibung": "Ein Fototag im Wildpark Lüneburger Heide.",
+  "titelbild": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-001.jpg",
+  "bilder": [
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-001.jpg",
+    "breite": 2000,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-002.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-003.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-004.jpg",
+    "breite": 2000,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-005.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-006.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-007.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-008.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-009.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-010.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-011.jpg",
+    "breite": 2000,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-012.jpg",
+    "breite": 1920,
+    "hoehe": 1920,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-013.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-014.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-015.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-016.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-017.jpg",
+    "breite": 1920,
+    "hoehe": 1920,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-018.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-019.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-020.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-021.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-022.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-023.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-024.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-025.jpg",
+    "breite": 1920,
+    "hoehe": 1920,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-026.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-027.jpg",
+    "breite": 1920,
+    "hoehe": 1920,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-028.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-029.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-030.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-031.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-032.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-033.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-034.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-035.jpg",
+    "breite": 1920,
+    "hoehe": 1920,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-036.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-037.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-038.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-039.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-040.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-041.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-042.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-043.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-044.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-045.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-046.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-047.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-048.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-049.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-050.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-051.jpg",
+    "breite": 2000,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-052.jpg",
+    "breite": 1920,
+    "hoehe": 1920,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-053.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-054.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-055.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-056.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-057.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-058.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-059.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-060.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-061.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-062.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-063.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-064.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-065.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   }
+  ]
+ },
+ {
+  "slug": "vogelpark-walsrode",
+  "titel": "Vogelpark Walsrode",
+  "kategorie": "Tierwelt",
+  "beschreibung": "Farben und Federn im Vogelpark Walsrode.",
+  "titelbild": "/fotos/vogelpark-walsrode/vogelpark-walsrode-001.jpg",
+  "bilder": [
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-001.jpg",
+    "breite": 1659,
+    "hoehe": 1659,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-002.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-003.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-004.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-005.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-006.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-007.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-008.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-009.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-010.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-011.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-012.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-013.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-014.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-015.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-016.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-017.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-018.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-019.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-020.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-021.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-022.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-023.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-024.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-025.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-026.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-027.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-028.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-029.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-030.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-031.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-032.jpg",
+    "breite": 1920,
+    "hoehe": 1920,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-033.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-034.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-035.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-036.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-037.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-038.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-039.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-040.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-041.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-042.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-043.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-044.jpg",
+    "breite": 1920,
+    "hoehe": 1079,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-045.jpg",
+    "breite": 1920,
+    "hoehe": 996,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-046.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-047.jpg",
+    "breite": 1366,
+    "hoehe": 1366,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-048.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-049.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-050.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/vogelpark-walsrode/vogelpark-walsrode-051.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   }
+  ]
+ },
+ {
+  "slug": "eulenkasten",
+  "titel": "Eulenkasten",
+  "kategorie": "Tierwelt",
+  "beschreibung": "Eulen aus nächster Nähe.",
+  "titelbild": "/fotos/eulenkasten/eulenkasten-001.jpg",
+  "bilder": [
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-001.jpg",
+    "breite": 1200,
+    "hoehe": 800,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-002.jpg",
+    "breite": 800,
+    "hoehe": 1200,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-003.jpg",
+    "breite": 800,
+    "hoehe": 1200,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-004.jpg",
+    "breite": 1200,
+    "hoehe": 800,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-005.jpg",
+    "breite": 1200,
+    "hoehe": 800,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-006.jpg",
+    "breite": 1200,
+    "hoehe": 800,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-007.jpg",
+    "breite": 1200,
+    "hoehe": 800,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-008.jpg",
+    "breite": 1200,
+    "hoehe": 800,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-009.jpg",
+    "breite": 800,
+    "hoehe": 1200,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-010.jpg",
+    "breite": 800,
+    "hoehe": 1200,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-011.jpg",
+    "breite": 1200,
+    "hoehe": 800,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-012.jpg",
+    "breite": 1200,
+    "hoehe": 800,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-013.jpg",
+    "breite": 800,
+    "hoehe": 1200,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-014.jpg",
+    "breite": 800,
+    "hoehe": 1200,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-015.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-016.jpg",
+    "breite": 800,
+    "hoehe": 1200,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-017.jpg",
+    "breite": 1200,
+    "hoehe": 800,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-018.jpg",
+    "breite": 800,
+    "hoehe": 1200,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-019.jpg",
+    "breite": 800,
+    "hoehe": 1200,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-020.jpg",
+    "breite": 1080,
+    "hoehe": 720,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-021.jpg",
+    "breite": 1920,
+    "hoehe": 1372,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-022.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-023.jpg",
+    "breite": 1920,
+    "hoehe": 1107,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-024.jpg",
+    "breite": 1920,
+    "hoehe": 1002,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-025.jpg",
+    "breite": 1642,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-026.jpg",
+    "breite": 1920,
+    "hoehe": 1163,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-027.jpg",
+    "breite": 1920,
+    "hoehe": 1108,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-028.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-029.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-030.jpg",
+    "breite": 1920,
+    "hoehe": 1133,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-031.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-032.jpg",
+    "breite": 1920,
+    "hoehe": 990,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-033.jpg",
+    "breite": 1383,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-034.jpg",
+    "breite": 1920,
+    "hoehe": 1036,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-035.jpg",
+    "breite": 1000,
+    "hoehe": 1500,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/eulenkasten/eulenkasten-036.jpg",
+    "breite": 1500,
+    "hoehe": 1000,
+    "quelle": "adobe"
+   }
+  ]
+ },
+ {
+  "slug": "sandkuhle",
+  "titel": "Sandkuhle",
+  "kategorie": "Tierwelt",
+  "beschreibung": "Saphira in der Sandkuhle – ein Fototag mit Freunden.",
+  "titelbild": "/fotos/sandkuhle/sandkuhle-001.jpg",
+  "bilder": [
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-001.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-002.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-003.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-004.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-005.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-006.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-007.jpg",
+    "breite": 1920,
+    "hoehe": 1297,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-008.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-009.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-010.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-011.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-012.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-013.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-014.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-015.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-016.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-017.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-018.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-019.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-020.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-021.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-022.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-023.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-024.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-025.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-026.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-027.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-028.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-029.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-030.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-031.jpg",
+    "breite": 1600,
+    "hoehe": 1163,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-032.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-033.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-034.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-035.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-036.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-037.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-038.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-039.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-040.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-041.jpg",
+    "breite": 1600,
+    "hoehe": 1067,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-042.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-043.jpg",
+    "breite": 1920,
+    "hoehe": 1082,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-044.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-045.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-046.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-047.jpg",
+    "breite": 1920,
+    "hoehe": 1080,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-048.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-049.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-050.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-051.jpg",
+    "breite": 1920,
+    "hoehe": 1920,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-052.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-053.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-054.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-055.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-056.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-057.jpg",
+    "breite": 1920,
+    "hoehe": 1918,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-058.jpg",
+    "breite": 1920,
+    "hoehe": 1920,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-059.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-060.jpg",
+    "breite": 1920,
+    "hoehe": 910,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-061.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-062.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/sandkuhle/sandkuhle-063.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   }
+  ]
+ },
+ {
+  "slug": "feuerwerk-der-turnkunst-2024",
+  "titel": "Feuerwerk der Turnkunst 2024",
+  "kategorie": "Bühne",
+  "beschreibung": "Artistik, Licht und Tempo auf der großen Bühne.",
+  "titelbild": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-001.jpg",
+  "bilder": [
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-001.jpg",
+    "breite": 1920,
+    "hoehe": 1920,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-002.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-003.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-004.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-005.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-006.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-007.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-008.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-009.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-010.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-011.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-012.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-013.jpg",
+    "breite": 1920,
+    "hoehe": 1920,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-014.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-015.jpg",
+    "breite": 1920,
+    "hoehe": 1920,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-016.jpg",
+    "breite": 1920,
+    "hoehe": 1920,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-017.jpg",
+    "breite": 1920,
+    "hoehe": 1920,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-018.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-019.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-020.jpg",
+    "breite": 2000,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-021.jpg",
+    "breite": 1920,
+    "hoehe": 1920,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-022.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-023.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-024.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-025.jpg",
+    "breite": 1920,
+    "hoehe": 1920,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-026.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-027.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-028.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-029.jpg",
+    "breite": 2000,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-030.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-031.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-032.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-033.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-034.jpg",
+    "breite": 1920,
+    "hoehe": 1920,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-035.jpg",
+    "breite": 1920,
+    "hoehe": 1920,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-036.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-037.jpg",
+    "breite": 2000,
+    "hoehe": 1333,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-038.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-039.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-040.jpg",
+    "breite": 1333,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-041.jpg",
+    "breite": 2000,
+    "hoehe": 2000,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-042.jpg",
+    "breite": 1920,
+    "hoehe": 1920,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-043.jpg",
+    "breite": 2000,
+    "hoehe": 1125,
+    "quelle": "adobe"
+   }
+  ]
+ },
+ {
+  "slug": "natur",
+  "titel": "Natur",
+  "kategorie": "Natur",
+  "beschreibung": "Kleine Naturmomente.",
+  "titelbild": "/fotos/natur/natur-001.jpg",
+  "bilder": [
+   {
+    "src": "/fotos/natur/natur-001.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/natur/natur-002.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
+   },
+   {
+    "src": "/fotos/natur/natur-003.jpg",
+    "breite": 1920,
+    "hoehe": 1280,
+    "quelle": "adobe"
    }
   ]
  }
