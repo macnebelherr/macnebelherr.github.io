@@ -1,17 +1,72 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import galerien from '../../data/galerien.json';
+import ebenenDaten from '../../data/ebenen.json';
 
 export function getStaticPaths() {
   return galerien.map(g => ({ params: { slug: g.slug } }));
 }
 
 const gallery = galerien.find(g => g.slug === Astro.params.slug)!;
+
+// Galerie-Kopf „Titel hinter dem Motiv“ (14.12.2026): Einstellungen pro Galerie in ebenen.json,
+// Bilder in public/ebenen/ (erzeugt von skripte/ebenen-bauen.py). Ohne Eintrag: alter Kopf.
+type Ebene = { motiv: string | null; fokus: string; titelOben: string; handy: 'hoch' | 'quer'; titelFarbe?: 'dunkel' };
+const ebene = (ebenenDaten as Record<string, Ebene>)[gallery.slug];
+
+// Lange Titel auf zwei möglichst gleich lange Zeilen verteilen; die Schriftgröße richtet sich
+// nach der längsten Zeile, damit jeder Titel die Bühne ähnlich breit füllt.
+function zeilen(titel: string): string[] {
+  const w = titel.split(' ');
+  if (titel.length <= 12 || w.length === 1) return [titel];
+  let beste = [titel], max = Infinity;
+  for (let i = 1; i < w.length; i++) {
+    const z = [w.slice(0, i).join(' '), w.slice(i).join(' ')];
+    const m = Math.max(...z.map(s => s.length));
+    if (m < max) { max = m; beste = z; }
+  }
+  return beste;
+}
+const titelZeilen = zeilen(gallery.titel);
+const laengste = Math.max(...titelZeilen.map(z => z.length));
 ---
 
 <BaseLayout title={gallery.titel} description={gallery.beschreibung}>
 
-  <!-- Back link + header -->
+  <!-- Galerie-Kopf: mit Ebenen (Foto – großer Titel – freigestelltes Motiv) oder der alte Text-Kopf -->
+  {ebene ? (
+  <div class="pt-28 pb-12 px-6 max-w-7xl mx-auto">
+    <a href="/portfolio" class="animate-fade-up opacity-0 text-zinc-500 hover:text-orange-400 transition-colors text-sm tracking-wider uppercase inline-flex items-center gap-2 mb-6">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 19l-7-7 7-7"/>
+      </svg>
+      Zurück zum Portfolio
+    </a>
+
+    <div class={`buehne handy-${ebene.handy} ${ebene.titelFarbe === 'dunkel' ? 'titel-dunkel' : ''}`} data-tiefe
+         style={`--fokus:${ebene.fokus}; --titel-oben:${ebene.titelOben}; --zeichen:${laengste};`}>
+      <img class="ebene" data-faktor="0.10" src={`/ebenen/${gallery.slug}-hintergrund.jpg`}
+           alt={gallery.titel} transition:name={`gallery-image-${gallery.slug}`} loading="eager" />
+      <div class="ebene titel" data-faktor="0.22">
+        <h1>{titelZeilen.map(z => <span>{z}</span>)}</h1>
+      </div>
+      {ebene.motiv && (
+        <img class="ebene vorne" data-faktor="0.04" src={`/ebenen/${gallery.slug}-motiv.webp`} alt="" loading="eager" />
+      )}
+      <div class="verlauf"></div>
+      <div class="unterzeile hidden md:block animate-fade-up opacity-0 delay-300">
+        <p class="text-orange-400 tracking-[0.2em] uppercase text-xs mb-2">{gallery.kategorie} · {gallery.bilder.length} Fotos</p>
+        <p class="text-zinc-300 max-w-xl font-light leading-relaxed">{gallery.beschreibung}</p>
+      </div>
+    </div>
+
+    {/* Handy: Text unter dem Bild statt darüber */}
+    <div class="md:hidden mt-5 animate-fade-up opacity-0 delay-300">
+      <p class="text-orange-400 tracking-[0.2em] uppercase text-xs mb-2">{gallery.kategorie} · {gallery.bilder.length} Fotos</p>
+      <p class="text-zinc-400 font-light leading-relaxed">{gallery.beschreibung}</p>
+    </div>
+  </div>
+  ) : (
   <div class="pt-32 pb-12 px-6 max-w-7xl mx-auto animate-fade-up opacity-0">
     <a href="/portfolio" class="text-zinc-500 hover:text-orange-400 transition-colors text-sm tracking-wider uppercase inline-flex items-center gap-2 mb-8">
       <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -24,6 +79,7 @@ const gallery = galerien.find(g => g.slug === Astro.params.slug)!;
     <p class="text-zinc-400 mt-4 max-w-xl font-light leading-relaxed">{gallery.beschreibung}</p>
     <div class="mt-4 w-16 h-px bg-orange-400"></div>
   </div>
+  )}
 
   <!-- Image Grid -->
   <div class="max-w-7xl mx-auto px-6 pb-20">
@@ -31,7 +87,8 @@ const gallery = galerien.find(g => g.slug === Astro.params.slug)!;
     <div class="columns-1 md:columns-2 lg:columns-3 gap-4 space-y-4">
       {/* Erstes Bild = Morph-Ziel: eigener Zweig, damit transition:name nur hier
           gesetzt wird und kein .reveal das Ziel unsichtbar macht */}
-      {gallery.bilder.map((bild, i) => i === 0 ? (
+      {/* Mit Ebenen-Kopf ist das Kopfbild das Morph-Ziel, dann läuft auch Bild 1 normal ein */}
+      {gallery.bilder.map((bild, i) => i === 0 && !ebene ? (
         <div class="gallery-item break-inside-avoid cursor-zoom-in rounded-xl overflow-hidden" data-lightbox-index={0} data-quelle={bild.quelle}>
           <img
             src={bild.src}
@@ -83,6 +140,76 @@ const gallery = galerien.find(g => g.slug === Astro.params.slug)!;
   </div>
 
 </BaseLayout>
+
+<style>
+  /* Galerie-Kopf „Titel hinter dem Motiv“: drei deckungsgleiche Ebenen in einer runden Bühne */
+  .buehne {
+    position: relative; height: min(80vh, 50rem); border-radius: 0.75rem; overflow: hidden;
+    background: #000; container-type: inline-size;
+  }
+  .ebene {
+    position: absolute; left: 0; top: -6%; width: 100%; height: 112%;
+    object-fit: cover; object-position: var(--fokus); will-change: transform;
+  }
+  .titel {
+    display: flex; justify-content: center; align-items: flex-start;
+    padding-top: var(--titel-oben); pointer-events: none;
+  }
+  .titel h1 {
+    /* Größe nach der längsten Titelzeile: füllt etwa 90 % der Bühnenbreite, höchstens 15rem */
+    font-size: min(15rem, calc(128cqw / var(--zeichen)));
+    font-weight: 100; letter-spacing: 0.06em; text-transform: uppercase; line-height: 1;
+    text-align: center; color: rgb(255 255 255 / 0.92); text-shadow: 0 4px 40px rgb(0 0 0 / 0.4);
+  }
+  .titel h1 span { display: block; white-space: nowrap; }
+  /* Helle Fotos (z. B. Sandkuhle): dunkler Titel */
+  .titel-dunkel .titel h1 { color: rgb(24 24 27 / 0.88); text-shadow: 0 2px 30px rgb(255 255 255 / 0.5); }
+  .vorne { z-index: 2; }
+  .verlauf {
+    position: absolute; inset: auto 0 0 0; height: 40%; z-index: 3; pointer-events: none;
+    background: linear-gradient(to top, rgb(9 9 11 / 0.9), transparent);
+  }
+  .unterzeile { position: absolute; left: 2rem; bottom: 1.75rem; right: 2rem; z-index: 4; }
+
+  /* Handy: nicht bildschirmhoch (sonst verdeckt das Motiv den Titel), Format je Foto */
+  @media (max-width: 767px) {
+    .buehne.handy-hoch { height: auto; aspect-ratio: 4 / 5; }
+    .buehne.handy-quer { height: auto; aspect-ratio: 3 / 2; }
+    .verlauf { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ebene { transform: none !important; }
+  }
+</style>
+
+<script>
+  // Ebenen-Bewegung im Galerie-Kopf: Jede Ebene wandert beim Scrollen etwas
+  // (data-faktor: Hintergrund mehr, Motiv kaum) – so entsteht Tiefe.
+  // Liest die Bühne bei jedem Aufruf neu aus dem DOM: ClientRouter-kompatibel.
+  const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function ebenenBewegen() {
+    const mitte = innerHeight / 2;
+    document.querySelectorAll<HTMLElement>('[data-tiefe]').forEach((block) => {
+      const r = block.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > innerHeight) return;
+      const abstand = r.top + r.height / 2 - mitte;
+      block.querySelectorAll<HTMLElement>('.ebene').forEach((ebene) => {
+        const f = parseFloat(ebene.dataset.faktor || '0');
+        ebene.style.transform = `translate3d(0, ${(-abstand * f).toFixed(1)}px, 0)`;
+      });
+    });
+  }
+  if (!ruhig) {
+    let wartet = false;
+    addEventListener('scroll', () => {
+      if (wartet) return;
+      wartet = true;
+      requestAnimationFrame(() => { ebenenBewegen(); wartet = false; });
+    }, { passive: true });
+    addEventListener('resize', ebenenBewegen);
+    document.addEventListener('astro:page-load', ebenenBewegen);
+  }
+</script>
 
 <script>
   // Lightbox per Event-Delegation: läuft genau einmal, liest die Bildliste

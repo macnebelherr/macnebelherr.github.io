@@ -1,0 +1,79 @@
+{
+  "_hinweis": "Galerie-Kopf 'Titel hinter dem Motiv'. Pro Galerie: quelle = Foto für den Kopf (aus public/), motiv = was freigestellt wird (englisch, für Nano Banana; null = keine Motiv-Ebene), leer = womit die Fläche hinter dem Motiv gefüllt wird, fokus = Bildausschnitt (CSS object-position), titelOben = Abstand des Titels von oben, handy = Format auf dem Handy (hoch 4:5 / quer 3:2), titelFarbe = dunkel für helle Fotos (sonst weiß). Ebenen erzeugt skripte/ebenen-bauen.py nach public/ebenen/. Fehlt eine Galerie hier, zeigt sie den alten Kopf.",
+  "hunde": {
+    "quelle": "fotos/hunde/hunde-001.jpg",
+    "motiv": "the three black dogs, including their collars and harness",
+    "leer": "the grain field and the grass path behind them",
+    "fokus": "50% 70%", "titelOben": "15%", "handy": "quer"
+  },
+  "portraets": {
+    "quelle": "fotos/portraets/portraets-001.jpg",
+    "motiv": "the woman, including her knitted hat with pompom, her hair, scarf and clothing",
+    "leer": "the same smooth dark brown studio backdrop",
+    "fokus": "50% 15%", "titelOben": "6%", "handy": "hoch"
+  },
+  "hochzeiten": {
+    "quelle": "fotos/hochzeiten/hochzeiten-001.jpg",
+    "motiv": "the bride and groom, including the wedding dress and veil",
+    "leer": "the wooden jetty, the candle light and the dark lake and reeds behind them",
+    "fokus": "50% 40%", "titelOben": "12%", "handy": "quer"
+  },
+  "tiere-und-voegel": {
+    "quelle": "fotos/tiere-und-voegel/tiere-und-voegel-001.jpg",
+    "motiv": null,
+    "fokus": "50% 40%", "titelOben": "10%", "handy": "quer"
+  },
+  "natur-und-garten": {
+    "quelle": "fotos/natur-und-garten/natur-und-garten-001.jpg",
+    "motiv": "the single red flower with its green stem",
+    "leer": "the soft blurred green garden background",
+    "fokus": "50% 50%", "titelOben": "14%", "handy": "quer"
+  },
+  "landschaft-und-himmel": {
+    "quelle": "fotos/landschaft-und-himmel/landschaft-und-himmel-001.jpg",
+    "motiv": null,
+    "fokus": "50% 40%", "titelOben": "14%", "handy": "quer"
+  },
+  "stillleben-und-details": {
+    "quelle": "fotos/stillleben-und-details/stillleben-und-details-001.jpg",
+    "motiv": "Kerze (Filter blockiert die KI, darum lokal über die Helligkeit)",
+    "maske": "helligkeit",
+    "fokus": "60% 50%", "titelOben": "12%", "handy": "quer"
+  },
+  "wildpark-lueneburger-heide": {
+    "quelle": "fotos/wildpark-lueneburger-heide/wildpark-lueneburger-heide-001.jpg",
+    "motiv": "the brown bear",
+    "leer": "the grass, rocks and green background behind it",
+    "fokus": "50% 15%", "titelOben": "3%", "handy": "hoch"
+  },
+  "vogelpark-walsrode": {
+    "quelle": "fotos/vogelpark-walsrode/vogelpark-walsrode-001.jpg",
+    "motiv": "the bald eagle, including its talons",
+    "leer": "the blurred green leaves and purple flowers behind it",
+    "fokus": "50% 25%", "titelOben": "10%", "handy": "hoch"
+  },
+  "eulenkasten": {
+    "quelle": "fotos/eulenkasten/eulenkasten-006.jpg",
+    "motiv": "the great grey owl",
+    "leer": "the soft blurred green forest background",
+    "fokus": "50% 30%", "titelOben": "10%", "handy": "quer"
+  },
+  "sandkuhle": {
+    "quelle": "fotos/sandkuhle/sandkuhle-001.jpg",
+    "motiv": "the black dog, including its collar",
+    "leer": "the bright, softly blurred background",
+    "fokus": "50% 30%", "titelOben": "12%", "handy": "quer", "titelFarbe": "dunkel"
+  },
+  "feuerwerk-der-turnkunst-2024": {
+    "quelle": "fotos/feuerwerk-der-turnkunst-2024/feuerwerk-der-turnkunst-2024-001.jpg",
+    "motiv": "the two performers on stage, including their hats, coats and shoes",
+    "leer": "the stage, the blue stage lighting and the backdrop behind them",
+    "fokus": "50% 55%", "titelOben": "20%", "handy": "hoch"
+  },
+  "natur": {
+    "quelle": "fotos/natur/natur-001.jpg",
+    "motiv": "the butterfly together with the purple flower it sits on",
+    "leer": "the soft blurred green background",
+    "fokus": "50% 50%", "titelOben": "12%", "handy": "quer"
+  }
+}
